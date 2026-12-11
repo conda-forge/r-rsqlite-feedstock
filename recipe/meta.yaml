@@ -3,7 +3,7 @@
 
 package:
   name: r-rsqlite
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f5a57e93d45f7e741ca1d64334235d0f783ffb94bce3678649ac50e88eeec28d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
